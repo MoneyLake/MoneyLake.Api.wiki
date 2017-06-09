@@ -11,7 +11,7 @@ Welcome to the MoneyLake.Api wiki!
 
 * **Backend:** .NET Core
 * **Frontend:** React + Webpack
-* **Database:** MS SQL
+* **Database:** MS SQL / Postgres / ? (limited by database provider)
 * **Hosting:** (investigate) AWS / Azure / ?
 * **CI:** Trevis / TeamCity (https://travis-ci.org/)
 * **DI:** (investigate) Octopus?
