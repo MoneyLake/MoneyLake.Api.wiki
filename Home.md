@@ -16,6 +16,7 @@ Welcome to the MoneyLake.Api wiki!
 * **CI:** Trevis / TeamCity (https://travis-ci.org/)
 * **DI:** (investigate) Octopus?
 * **CMS** (for translations) - (investigate) https://www.contentful.com/ or https://piranhacms.org/
+* **Logs** (ELK? Elastic search + Logstash + Kibana)
 
 
 
