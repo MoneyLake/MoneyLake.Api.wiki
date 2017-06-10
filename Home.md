@@ -2,10 +2,9 @@ Welcome to the MoneyLake.Api wiki!
 
 ## Main features of the project
 
-- login with email + password (optional: facebook / google account, can use auth0.com integration)
-- a user can report workings hours on a certain issue (like JIRA)
-- issues belongs to a certain project (greenhouse)
-- admin should be able to see all works in a greenhouse for a certain period, compare two periods
+- An admin should be able to manage logins, a login can be a email + password (optional: facebook / google account, can use auth0.com integration)
+- An admin should be able to see all works in a greenhouse for a certain period
+- A user should be able to log his work like "doing <operation> in greenhouse number <N>, it tool <Z> hours on a certain date.
 
 ## Technology stack
 
